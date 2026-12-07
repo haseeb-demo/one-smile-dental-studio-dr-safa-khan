@@ -1,0 +1,9 @@
+# /One Smile Dental Studio - Dr Safa Khan/
+
+Canonical Origin: https://haseeb-demo.github.io/one-smile-dental-studio-dr-safa-khan
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/one-smile-dental-studio-dr-safa-khan/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/one-smile-dental-studio-dr-safa-khan/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/one-smile-dental-studio-dr-safa-khan/robots.txt): Crawler rules and permissions.
